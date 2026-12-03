@@ -21,7 +21,7 @@ public class BookingRequestDTO {
 
     @NotBlank(message = "Subject is required")
     private String subject;
-
+    @NotNull(message = "Exam date is required")
     @Future(message = "Exam date must be in the future")
     private LocalDate examDate;
 
